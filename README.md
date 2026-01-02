@@ -1,3 +1,7 @@
+
+[![Open in Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/sobiamehak/hackathon_2_ai?quickstart=1)
+
+
 # In-Memory Console Todo App (Phase I)
 
 A clean, modular, and fully tested console-based Todo application built with **pure Python 3** (standard library only). Designed as a strong foundation for hackathon submissions and future phased evolution (e.g., file persistence, web UI, advanced features).
